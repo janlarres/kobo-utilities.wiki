@@ -19,6 +19,9 @@ Known problems:
 
 - There are currently no known problems.
 
+![Menu](https://github.com/janlarres/kobo-utilities/raw/main/images/screenshots/menu.png)
+![Options](https://github.com/janlarres/kobo-utilities/raw/main/images/screenshots/options.png)
+
 ## Warning
 
 Almost all function of this plugin directly update the database on the
