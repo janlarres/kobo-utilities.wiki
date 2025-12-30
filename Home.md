@@ -960,8 +960,7 @@ following steps are done:
 The backup files are named to show when the backup was done and which
 device. The format of the name is:
 
-> KoboReader-\<device model\>-\<device serial
-> number\>-\<timestamp\>.\[zip|sqlite\]
+> KoboReader-\<device model\>-\<device serial number\>-\<timestamp\>.\[zip|sqlite\]
 
 Where:
 
