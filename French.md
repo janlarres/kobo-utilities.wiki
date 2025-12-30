@@ -61,7 +61,10 @@ sur le menu plugins. Il y a deux zones indispensables à configurer: les
 <u>colonnes</u> à utiliser par le plugin et <u>l'action à prendre
 lorsque le bouton du plugin est pressé</u>.
 
+<!-- prettier-ignore-start -->
+<a id="ConfigurationDialog"></a>
 ### Configuration Dialog
+<!-- prettier-ignore-end -->
 
 La boîte de dialogue de configuration comporte trois onglets:
 
@@ -204,7 +207,10 @@ Pour la plupart des fonctions disponibles, le mode opératoire est:
 4.  Appuyer sur le bouton OK. Si vous appuyez sur le bouton Annuler,
     aucune modification n'est effectuée.
 
+<!-- prettier-ignore-start -->
+<a id="SetReaderFonts"></a>
 ### Définir la police du lecteur pour les livres sélectionnés.
+<!-- prettier-ignore-end -->
 
 Lorsque les paramètres du lecteur sont modifiés dans la liseuse Kobo,
 ils sont mémorisés pour ce livre et pour tout livre ouvert à venir. Cela
@@ -274,7 +280,10 @@ Cette fonction est disponible pour la bibliothèque _(de Calibre ?)_ et
 la liste de vos liseuses Kobo et fonctionne pour tous les types de
 livres qui stockent ces paramètres.
 
+<!-- prettier-ignore-start -->
+<a id="UpdateMetadata"></a>
 ### Update metadata in device library
+<!-- prettier-ignore-end -->
 
 Les métadonnées affichées sur la liseuse sont lues dans les livres à
 _"chargement unique"_ la première fois que la liseuse les découvre. Si
@@ -311,7 +320,10 @@ Les options de la boîte de dialogue sont les suivantes:
   est identique à «Modifier l'état d'avancement de lecture dans la
   bibliothèque de la liseuse Kobo» Ces options sont décrites ici:
 
+<!-- prettier-ignore-start -->
+<a id="ChangeReadingStatus"></a>
 ### Modifier l'état de lecture
+<!-- prettier-ignore-end -->
 
 Permet de modifier l'état d'avancement de lecture des livres d'une
 liseuse Kobo absents la bibliothèque de Calibre. Une utilisation prévue
@@ -391,7 +403,10 @@ Pour gérer la série sur la liseuse, à partir de la liste des liseuses:
     les enregistrer ou sur le bouton d'annulation pour n'apporter aucune
     modification à la base de données de la liseuse Kobo.
 
+<!-- prettier-ignore-start -->
+<a id="StoreCurrentBookmark"></a>
 ### Enregistrer / restaurer le signet actuel.
+<!-- prettier-ignore-end -->
 
 Cela permet d'enregistrer l'état de lecture actuel dans la bibliothèque
 de Calibre pour un ePub. Ce qui peut ensuite être renvoyé à la liseuse
@@ -466,7 +481,10 @@ Les options de la boîte de dialogue sont les suivantes:
   profil d'une liseuse Kobo actuellement connectée. Mais, tout profil
   peut être utilisé.
 
+<!-- prettier-ignore-start -->
+<a id="ShowReadingPositionChanges"></a>
 #### La boîte de dialogue "Afficher les changements de position de lecture".
+<!-- prettier-ignore-end -->
 
 La boîte de dialogue "Afficher les changements de position de lecture"
 affiche la liste des livres dont la position de lecture a changé. Chaque
@@ -488,7 +506,10 @@ d'avancement de lecture est exécuté comme tâche en arrière-plan. Il peut
 s'agir d'un démarrage manuel ou d'une exécution automatique lorsque la
 liseuse est connectée.
 
+<!-- prettier-ignore-start -->
+<a id="UploadCovers"></a>
 ### Importer des couvertures pour des livres sélectionnés.
+<!-- prettier-ignore-end -->
 
 Vous pouvez ainsi modifier la couverture d'une liseuse Kobo avec celle
 actuellement utilisée dans la bibliothèque de Calibre.
@@ -509,7 +530,10 @@ Les options de la boîte de dialogue sont les suivantes:
   pour les KePubs (Kobo) avec la couverture de la bibliothèque de
   Calibre.
 
+<!-- prettier-ignore-start -->
+<a id="RemoveCovers"></a>
 ### Enlever les couvertures des livres sélectionnés.
+<!-- prettier-ignore-end -->
 
 Cela supprimera les couvertures sauvegardées pour les livres
 sélectionnés d'une liseuse Kobo. Cela permettra au dispositif de
@@ -529,7 +553,10 @@ Cette action s'applique à la bibliothèque et aux listes de liseuses
 Kobo. Elle fonctionnera pour tous les types de livre qui mémorisent ces
 paramètres.
 
+<!-- prettier-ignore-start -->
+<a id="CleanImagesDir"></a>
 ### Nettoyage du répertoire d'images.
+<!-- prettier-ignore-end -->
 
 La commande scrute le répertoire d'images sur la liseuse Kobo afin de
 déterminer toutes les images de couverture qui ne sont pas pour des
@@ -551,7 +578,10 @@ couverture en surplus trouvés et supprimés s'affiche. Appuyez sur le
 bouton "Afficher les détails" pour afficher la liste des fichiers
 d'image de couverture supplémentaires qui ont été trouvés.
 
+<!-- prettier-ignore-start -->
+<a id="SetRelatedBooks"></a>
 ### Régler les livres considérés comme en rapport.
+<!-- prettier-ignore-end -->
 
 Dans les détails de chaque livre, il existe une zone «Livre connexe».
 Kobo la remplit pour les livres synchronisés à partir de son serveur
@@ -612,7 +642,10 @@ affiche dans une boîte de dialogue. Les annotations peuvent être copiées
 et sauvegardées ailleurs. Les annotations sont récupérées en utilisant
 le même code que "Récupérer les annotations".
 
+<!-- prettier-ignore-start -->
+<a id="BackupAnnotations"></a>
 ### Sauvegarde du fichier d'annotation.
+<!-- prettier-ignore-end -->
 
 Les annotations pour ePubs sont stockées sur la liseuse en deux
 endroits: la base interne et dans les fichiers eux-mêmes. Les fichiers
@@ -626,7 +659,10 @@ lequel copier les fichiers. Entrez le nom du répertoire ou appuyez sur
 le bouton "..." pour sélectionner un répertoire. Lorsque le répertoire a
 été saisi, appuyez sur le bouton OK pour copier les fichiers.
 
+<!-- prettier-ignore-start -->
+<a id="RemoveAnnotations"></a>
 ### Enlever les fichiers d'annotation.
+<!-- prettier-ignore-end -->
 
 Les annotations sur la liseuse sont stockées en deux endroits. Pour tous
 les livres, ils sont stockés dans la base des liseuses. Pour les ePubs
@@ -711,7 +747,10 @@ Cela se fait de la même manière que lorsque la liseuse est connectée en
 premier. L'utilisation principale est d'envoyer les informations à la
 liseuse: les changements pour les étagères.
 
+<!-- prettier-ignore-start -->
+<a id="FixDuplicateCollections"></a>
 ### Réparer les étagères dupliquées.
+<!-- prettier-ignore-end -->
 
 En raison de certaines erreurs lors de la synchronisation avec le
 serveur Kobo, les étagères semblent parfois être dupliquées. Il ya
@@ -754,7 +793,10 @@ n'est probablement pas important.
 Cette fonction est disponible pour la bibliothèque et les listes de
 liseuses Kobo.
 
+<!-- prettier-ignore-start -->
+<a id="BlockAnalyticsEvents"></a>
 ### Bloquer les évènement d'analyse.
+<!-- prettier-ignore-end -->
 
 Les liseuses Kobo collectent des informations sur les actions prises sur
 la liseuse. Ceci est stocké dans une table de base de données appelée

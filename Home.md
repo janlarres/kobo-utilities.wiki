@@ -63,7 +63,10 @@ plugins menu. There are two areas that need to be configured: the
 columns to be used by the plugin and the action to be taken when the
 plugin button is pressed.
 
+<!-- prettier-ignore-start -->
+<a id="ConfigurationDialog"></a>
 ### Configuration Dialog
+<!-- prettier-ignore-end -->
 
 The configuration dialog has three tabs:
 
@@ -240,7 +243,10 @@ For most of the functions available, the way to use them are:
 4.  Press the OK button. If the Cancel button is pressed, no changes are
     made.
 
+<!-- prettier-ignore-start -->
+<a id="SetReaderFonts"></a>
 ### Set Reader Font for Selected Books
+<!-- prettier-ignore-end -->
 
 When the reader settings are changed in the device, they are stored for
 that book and for any future book opened. This allows the user to change
@@ -295,7 +301,10 @@ continue by pressing "Yes" or stop by pressing "No".
 This function is available for both the library and device lists. It
 will work for all book types that store the settings.
 
+<!-- prettier-ignore-start -->
+<a id="UpdateMetadata"></a>
 ### Update metadata in device library
+<!-- prettier-ignore-end -->
 
 The metadata displayed on the device is read from sideloaded books the
 first time the device sees them. If the book and metadata is changed and
@@ -325,7 +334,10 @@ The options on the dialog are:
   status of the books on the device. The function is identical to
   "Change Reading Status in device library" and it is described there.
 
+<!-- prettier-ignore-start -->
+<a id="ChangeReadingStatus"></a>
 ### Change Reading Status in device library
+<!-- prettier-ignore-end -->
 
 This allows the reading status of books in the device that are not in
 the Calibre library to be changed. An intended use is to reset an
@@ -397,7 +409,10 @@ To manage series on the device, from the device list:
     the cancel button to quit. No changes are made to the device
     database unless the OK button is pressed.
 
+<!-- prettier-ignore-start -->
+<a id="StoreCurrentBookmark"></a>
 ### Store/restore reading positions
+<!-- prettier-ignore-end -->
 
 This allows the current reading position in an ePub to be stored in the
 Calibre library. This can then be sent back to the device or another
@@ -457,7 +472,10 @@ The options on the dialog are:
 - Profile - Choose the profile to be used. This defaults to the profile
   for the currently connected device. But, any profile can be used.
 
+<!-- prettier-ignore-start -->
+<a id="ShowReadingPositionChanges"></a>
 #### The "Show Reading Position Changes" dialog
+<!-- prettier-ignore-end -->
 
 The "Show Reading Position Changes" dialog shows the list of books whose
 reading position has changed. Each book is listed with the percent read
@@ -592,7 +610,10 @@ The way I use this is:
 5.  I then use the function to check for changes to the ToC. And update
     as needed.
 
+<!-- prettier-ignore-start -->
+<a id="UploadCovers"></a>
 ### Upload covers for Selected Books
+<!-- prettier-ignore-end -->
 
 With this, you can change the cover on the device to the current cover
 in the Calibre library.
@@ -611,7 +632,10 @@ The options on the dialog are:
 - Upload covers for Kobo ePubs - Replace covers for Kobo KePubs with the
   cover from the Calibre library.
 
+<!-- prettier-ignore-start -->
+<a id="RemoveCovers"></a>
 ### Remove covers for Selected Books
+<!-- prettier-ignore-end -->
 
 This will remove saved covers for the selected books from the device.
 This will allow the device to regenerate covers for these books when
@@ -629,7 +653,10 @@ The options on the dialog are:
 This function is available for both the library and device lists. It
 will work for all book types that store the settings.
 
+<!-- prettier-ignore-start -->
+<a id="CleanImagesDir"></a>
 ### Clean Images Directory
+<!-- prettier-ignore-end -->
 
 This looks at the images directory on the device and looks for any cover
 images that are not for books currently in the device database. The
@@ -648,7 +675,10 @@ When the job is finished, how many extra cover image files were found
 and deleted is displayed. Pressing the "**Show Details**" button will
 list the extra cover image files that were found.
 
+<!-- prettier-ignore-start -->
+<a id="SetRelatedBooks"></a>
 ### Set Related Books
+<!-- prettier-ignore-end -->
 
 Note: This is only supported in firmware versions before 4.4.0.
 
@@ -702,7 +732,10 @@ This will retrieve any annotations for the selected books and display
 them in a dialog. The annotations can be copied and save elsewhere. The
 annotations are retrieve using the same code as the "Fetch annotations".
 
+<!-- prettier-ignore-start -->
+<a id="BackupAnnotations"></a>
 ### Back up Annotation File
+<!-- prettier-ignore-end -->
 
 Annotations for ePubs are stored on the device in two places: the
 internal database and files. The files have type "ANNOT" and are stored
@@ -715,7 +748,10 @@ Either enter the directory name, or press the "..." button to select a
 directory. When the directory has been entered, press the OK button to
 copy the files.
 
+<!-- prettier-ignore-start -->
+<a id="RemoveAnnotations"></a>
 ### Remove Annotations Files
+<!-- prettier-ignore-end -->
 
 Annotations on the device are stored in two places. For all books, they
 are stored in the device database. For ePubs and PDFs that are in the
@@ -791,7 +827,10 @@ in the same way as when the device is first connected. The main use for
 this is it will cause any changes for collections and series information
 to be sent to the device.
 
+<!-- prettier-ignore-start -->
+<a id="FixDuplicateCollections"></a>
 ### Fix Duplicate Collections
+<!-- prettier-ignore-end -->
 
 Due to some errors with syncing to the Kobo server, the collections
 occasionally appear to be duplicated. There are several things that can
@@ -830,7 +869,10 @@ sync the collections in the future, this probably isn't important.
 
 This function is available for both the library and device lists.
 
+<!-- prettier-ignore-start -->
+<a id="BlockAnalyticsEvents"></a>
 ### Block Analytics Events
+<!-- prettier-ignore-end -->
 
 The Kobo devices collect information about actions taken on the device.
 This is stored in a database table called "AnalyticsEvents". There is
