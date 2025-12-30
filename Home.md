@@ -1006,6 +1006,8 @@ remember, it will take time to read the report, think about what could
 be going on and then write a response. And I am probably in a different
 timezone to you. Plus, this is done in my spare time.
 
+### Creating a debug log
+
 After hearing of a problem, I might ask you to run Calibre in debugging
 mode and send me the output produced. If I do, these are the steps:
 
