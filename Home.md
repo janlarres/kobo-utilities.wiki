@@ -1,7 +1,7 @@
 [![MobileRead][mobileread-image]][mobileread-url]
 [![History][changelog-image]][changelog-url]
 
-[Version française](../French)
+[Version française](French)
 
 # Kobo Utilities Plugin
 
