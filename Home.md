@@ -19,8 +19,8 @@ Known problems:
 
 - There are currently no known problems.
 
-<img src="https://github.com/janlarres/kobo-utilities/raw/main/images/screenshots/menu.png" alt="Menu" width="250"/>
-<img src="https://github.com/janlarres/kobo-utilities/raw/main/images/screenshots/options.png" alt="Options" width="350"/>
+<img src="https://github.com/janlarres/kobo-utilities/raw/main/images/screenshots/menu.png" alt="Menu" width="300"/>
+<img src="https://github.com/janlarres/kobo-utilities/raw/main/images/screenshots/options.png" alt="Options" width="500"/>
 
 ## Warning
 
