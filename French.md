@@ -3,39 +3,7 @@
 Ce _Module Utilitaires Kobo_ ajoute à Calibre une fonction
 supplémentaire destinée à fonctionner avec les liseuses Kobo e-ink
 eReaders. Elle permet des modifications sur ces liseuses autrement
-impossibles à réaliser ou les rend encore plus faciles à réaliser. Les
-fonctions actuelles du plugin sont:
-
-- [Fixer ou supprimer les réglages de fontes pour des livres
-  spécifiques.](#SetReaderFonts)
-- [La mise à jour directe des métadonnées sur la
-  liseuse.](#UpdateMetadata) Cela inclut: Titre, Auteur, Séries,
-  Commentaires/Synopsis, Editeur et Date, ISBN, Langue et Notation.
-- [Le changement de l'état de l'avancement dans la
-  lecture.](#ChangeReadingStatus)
-- [La gestion des informations de séries pour les livres dans la
-  liseuse.](#ManageSeriesInfo) qui concerne principalement les livres
-  qui ne sont PAS dans la bibliothèque de Calibre comme par exemple les
-  livres au format KePubs.
-- [Enregistrer la position de votre lecture pour les fichiers au format
-  ePub.](#StoreCurrentBookmark)
-- [Transférer ou supprimer les couvertures de tous les livres de la
-  bibliothèque.](#UploadCovers) KePubs compris.
-- Une paire d'options d'annotations qui ne me satisfont pas pleinement.
-- Lister les livres absents de la base d'une liseuse Kobo. Seulement les
-  livres que Calibre pense devoir être dans cette base de données.
-- [Agir sur les livres connexes proposés.](#SetRelatedBooks)
-- [Supprimer les fichiers d'annotations d'une liseuse
-  Kobo.](#RemoveAnnotations)
-- [Faire une sauvegarde de la base de données d'une liseuse
-  Kobo.](#BackupDatabase)
-- Quelques fonctionnalités peuvent être lancées [automatiquement quand
-  la liseuse est connectée](#Automating).
-- Lancer une vérification d'intégrité de la base de données qui ne
-  solutionne aucun problème éventuel mais affiche un diagnostic
-  seulement.
-- Fonction différente selon que vous "regardez" la bibliothèque ou la
-  liste des liseuses (NDT: Traduction à confirmer).
+impossibles à réaliser ou les rend encore plus faciles à réaliser.
 
 Le plugin supporte la WiFi, Touch, Glo, Mini, Aura HD, Aura et Aura H20.
 Les options sont <u>limitées en connexion WiFi</u>. Le plugin

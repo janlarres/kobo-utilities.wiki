@@ -3,32 +3,7 @@
 The _Kobo Utilities Plugin_ adds extra function to Calibre for working
 with Kobo and newer Tolino (2024 onward) E-Ink eReaders. This will allow
 changes on the eReaders that either cannot be done or will make them
-easier to do. The current functions of the plugin are:
-
-- [Set/Remove font settings for specific books.](#SetReaderFonts)
-- [Update metadata directly to the database on the
-  device.](#UpdateMetadata) This includes: Title, Author, Series,
-  Comments/Synopsis, Publisher and Date, ISBN, Language and Rating.
-- [Change the reading status.](#ChangeReadingStatus)
-- [Manage series info for books on the device.](#ManageSeriesInfo) This
-  is mainly for books not in the Calibre library including KePubs.
-- [Store/record current reading position for
-  ePubs.](#StoreCurrentBookmark)
-- [Update the ToC for books on the device](#UpdateToC)
-- [Upload/Remove covers for all books in the library.](#UploadCovers)
-  This includes KePubs.
-- A couple of annotations options that I'm not happy with.
-- List the books missing from the device database. This only lists the
-  books that Calibre thinks should be in the database.
-- [Set related books for sideloaded books.](#SetRelatedBooks)
-- [Remove annotations files from the device.](#RemoveAnnotations)
-- [Back up the device database.](#BackupDatabase)
-- Some functions can be [run automatically when the device is
-  connected](#Automating).
-- Run integrity check on the database. It doesn't fix anything, but it
-  tells you if the database is OK or not.
-- Different function depending on whether you are looking at the library
-  or the device list.
+easier to do.
 
 The plugin supports the WiFi, Touch, Glo, Mini, Aura HD, Aura and Aura
 H20. When a WiFi is being used, the options are limited options it
