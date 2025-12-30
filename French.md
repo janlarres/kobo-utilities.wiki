@@ -74,7 +74,7 @@ La boîte de dialogue de configuration comporte trois onglets:
   personnes différentes, cela leur permet d'enregistrer leur propres
   état de lecture pour chaque livre dans la même bibliothèque de
   Calibre. Les colonnes personnalisées nécessaires sont décrites dans
-  ["Colonnes pour le plugin"](#Columns).
+  ["Colonnes pour le plugin"](#colonnes-pour-le-plugin).
 
 - Appareils ( Liseuses Kobo )
 
@@ -800,7 +800,7 @@ corrompue, les erreurs trouvées dans la base seront affichées.
 
 S'il y a une erreur dans la base, il n'y a généralement pas beaucoup de
 choses à faire pour la corriger. Si le problème est uniquement avec les
-index, la [compression de la base](#CompressDatabase) pourrait le
+index, la [compression de la base](#compresser-la-base-dune-liseuse-kobo) pourrait le
 résoudre. Toutefois, la plupart des erreurs ne seront corrigées que si
 vous restaurez une sauvegarde de la base ou que vous vous déconnectez du
 compte Kobo sur la liseuse et que vous vous reconnectez. Si cela ne
@@ -834,7 +834,7 @@ Kobo.
 
 Si vous souhaitez exécuter la sauvegarde lorsque la liseuse est
 connectée à Calibre, reportez-vous à la section "[Sauvegarde automatique
-des liseuses](#AutomaticDeviceBackup)".
+des liseuses](#sauvegarde-de-liseuse)".
 
 ### Automatisation des actions.
 
@@ -927,7 +927,7 @@ Expression dans laquelle:
 ### Personnaliser le plugin.
 
 La boîte de dialogue de configuration s'affiche. Les détails se trouvent
-dans la section ["Configuration"](#ConfigurationDialog) et les sections
+dans la section ["Configuration"](#configuration-dialog) et les sections
 suivantes.
 
 ### À propos de ce plugin.

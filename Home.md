@@ -66,7 +66,7 @@ The configuration dialog has three tabs:
   for storing the reading positions of books. If you have different
   devices use by different people, this allows them to store their
   reading status for each book in the same Calibre library. The custom
-  columns needed are described in ["Columns for the Plugin"](#Columns).
+  columns needed are described in ["Columns for the Plugin"](#columns-for-the-plugin).
 
 - Devices
 
@@ -864,10 +864,10 @@ is corrupt, the errors found in the database will be displayed.
 
 If there is an error in the database, there is generally not much that
 can be done to fix it. If the problem is only with the indexes, then
-[compressing the database](#CompressDatabase) might fix it. But, most
-errors will only be fixed restoring a database backup, or signing out of
-the Kobo account on the device and signing back in. If this doesn't
-work, a factory reset might be needed.
+[compressing the database](#compress-the-device-database) might fix it.
+But, most errors will only be fixed restoring a database backup, or signing out
+of the Kobo account on the device and signing back in. If this doesn't work, a
+factory reset might be needed.
 
 ### Compress the device database
 
@@ -893,7 +893,7 @@ database and a name for the backup. Once these are selected, pressing
 "Save" will copy the database from the device.
 
 If you would like to run the backup when the device is connected to
-Calibre, see "[Automatic Device Backup](#AutomaticDeviceBackup)".
+Calibre, see "[Automatic Device Backup](#device-backup)".
 
 ### Automating Actions
 
@@ -974,7 +974,7 @@ Where:
 ### Customize plugin
 
 This displays the configuration dialog. The details are in
-["Configuration"](#ConfigurationDialog) and the following sections.
+["Configuration"](#configuration-dialog) and the following sections.
 
 ### About Plugin
 
