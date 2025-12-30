@@ -1,6 +1,8 @@
 [![MobileRead][mobileread-image]][mobileread-url]
 [![History][changelog-image]][changelog-url]
 
+[Version française](../French)
+
 # Kobo Utilities Plugin
 
 The _Kobo Utilities Plugin_ adds extra function to Calibre for working
