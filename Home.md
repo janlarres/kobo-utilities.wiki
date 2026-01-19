@@ -112,7 +112,7 @@ The columns and types needed are:
   chosen, it is recommended to set the 'interpret as' type to 'short
   text, like a title.'
 - Percent Read: This is the current percentage read for the book. It
-  must be an "Integers" column.
+  must be an "Integers" or "Floating point numbers" column.
 - Rating: This is the rating of the book. The standard "Rating" column
   in Calibre can be used, or a custom used. If a custom column is used,
   it must be either a "Ratings, shown with stars" or an "Integers" type
