@@ -985,25 +985,17 @@ do this:
     several backups. The plugin will delete older backups when this
     number of backups is reached. If it is not entered, you will need to
     manually delete old backups.
-9.  The configuration files are put into a zip file. If "Compress
-    database with config files" is selected, the database backup is also
-    put into this file. This will save space. If the option is not
-    selected, the database backup will be saved as a separate file.
 
 When the device is connected, a background job is started in Calibre to
 do the backup. The first step of this job is to determine if a backup is
 needed. If it is not, then nothing is done. If a backup is needed, the
 following steps are done:
 
-1.  The device database is copied to the backup destination
-2.  A check is run on the database to make sure it is not corrupt. If it
-    is corrupt, an error will be display and the backup file will have
-    "CORRUPT" added to the name. No further action is taken.
-3.  The configuration files are copied to a zip file in the backup
+1.  A check is run on the database to make sure it is not corrupt. If it
+    is corrupt, an error will be displayed and the backup will be aborted.
+2.  The configuration files and database are copied to a zip file in the backup
     destination.
-4.  If the database backup is to be compressed, it is moved into the
-    above zip file.
-5.  If the copies to keep has been set and there are more than this
+3.  If the copies to keep has been set and there are more than this
     number of backups, the oldest are deleted until the correct number
     are left.
 
